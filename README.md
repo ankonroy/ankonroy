@@ -74,7 +74,7 @@ I specialize in building scalable web applications, designing REST APIs, and tak
 
 I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
 
-- **Portfolio:** [my-portfolio-2-1t64.onrender.com](https://my-portfolio-2-1t64.onrender.com)
+- **Portfolio:** [ankonroy.github.io/my_portfolio_2/](https://ankonroy.github.io/my_portfolio_2/)
 - **LinkedIn:** [linkedin.com/in/ankon-roy](https://www.linkedin.com/in/ankon-roy)
 - **Email:** [ankonroy31416@gmail.com](mailto:ankonroy31416@gmail.com)
 
